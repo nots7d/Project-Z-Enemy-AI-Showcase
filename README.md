@@ -4,6 +4,10 @@ A showcase of the enemy AI developed for Project Z, an unreleased survival game 
 
 The AI supports different enemy archetypes with their own combat behaviors and properties.
 
+## Third-party dependencies
+
+- [SimplePath](https://github.com/ahmicy/simplepath)
+
 ## Demonstration
 
 [Project Z - Enemy AI Showcase](https://youtu.be/GiTxA7u4LVg)
