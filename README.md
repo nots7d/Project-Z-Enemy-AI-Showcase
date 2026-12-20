@@ -17,7 +17,7 @@ The AI supports different enemy archetypes with their own combat behaviors and p
 - Player targeting and pursuit
 - Distance based decision making
 - Melee and ranged enemy archetypes
-- Projectile-based ranged attacks
+- Projectile based ranged attacks
 - Stun and recovery behavior
 - Enemy elimination and player reward integration
 
